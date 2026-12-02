@@ -30,6 +30,9 @@ tools:
 
 steps:
   - {name: Setup .NET SDK, uses: actions/setup-dotnet@v6, with: {dotnet-version: 10.0.x}}
+  - {name: Prepare dotnet runtime dirs, run: "mkdir -p /tmp/gh-aw/xdg-runtime /tmp/gh-aw/dotnet-home && chmod 700 /tmp/gh-aw/xdg-runtime"}
+
+env: {XDG_RUNTIME_DIR: /tmp/gh-aw/xdg-runtime, DOTNET_CLI_HOME: /tmp/gh-aw/dotnet-home, DOTNET_NOLOGO: "1", DOTNET_CLI_TELEMETRY_OPTOUT: "1", DOTNET_SKIP_FIRST_TIME_EXPERIENCE: "1", MSBUILDDISABLENODEREUSE: "1"}
 
 safe-outputs:
   mentions: false
