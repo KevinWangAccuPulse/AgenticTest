@@ -1,3 +1,6 @@
 .vs/
 /AgenticTestApp/AgenticTestApp/bin/Debug/net10.0-windows
 /AgenticTestApp/AgenticTestApp/obj
+/AgenticTestApp/AgenticTestApp/bin/Release/net10.0-windows
+/AgenticTestApp/AgenticTestApp.Tests/bin
+/AgenticTestApp/AgenticTestApp.Tests/obj

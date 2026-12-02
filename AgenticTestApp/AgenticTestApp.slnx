@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="AgenticTestApp.Tests/AgenticTestApp.Tests.csproj" />
   <Project Path="AgenticTestApp/AgenticTestApp.csproj" />
 </Solution>
