@@ -30,6 +30,12 @@ namespace AgenticTestApp
             }
         }
 
+        private void ClearButton_Click(object sender, RoutedEventArgs e)
+        {
+            TitleTextBox.Clear();
+            DescriptionTextBox.Clear();
+        }
+
         private void WriteButton_Click(object sender, RoutedEventArgs e)
         {
             try
